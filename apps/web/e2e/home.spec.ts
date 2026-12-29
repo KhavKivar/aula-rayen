@@ -49,7 +49,7 @@ test("every «Agendar hora» button opens Calendly in a new tab", async ({
   for (const button of await buttons.all()) {
     await expect(button).toHaveAttribute(
       "href",
-      /^https:\/\/calendly\.com\/scalderondiz/,
+      /^https:\/\/calendly\.com\/rayenpsicologatribunales\/30min$/,
     );
     await expect(button).toHaveAttribute("target", "_blank");
   }
